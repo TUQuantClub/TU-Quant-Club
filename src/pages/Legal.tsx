@@ -27,26 +27,26 @@ export function Imprint() {
       <p>
         {CLUB}
         <br />
-        <Fill>Registered name of the association, e.g. “TU Quant Club e.V.”</Fill>
+        <Fill>TU Quant Club”</Fill>
         <br />
-        <Fill>Street and number</Fill>
+        <Fill>Arcisstraße 21</Fill>
         <br />
-        <Fill>Postcode</Fill> Munich, Germany
+        <Fill>80333</Fill> Munich, Germany
       </p>
 
       <h2>Represented by</h2>
       <p>
-        <Fill>Name of the president / board member(s) authorised to represent the club</Fill>
+        <Fill>President: Luis Q. Gonzales, Vice-President: Rafeal Zimmer</Fill>
       </p>
 
       <h2>Contact</h2>
       <p>
-        Email: {EMAIL}
+        Email:  {EMAIL}
       </p>
 
       <h2>Register entry</h2>
       <p>
-        <Fill>Register court and register number (if registered as an e.V.), otherwise remove this section</Fill>
+        <Fill>Register court and register number TO DO STILL</Fill>
       </p>
 
       <h2>Responsible for content according to § 18 (2) MStV</h2>
