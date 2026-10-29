@@ -17,8 +17,8 @@ const OFFERS = [
     tint: undefined,
   },
   {
-    title: 'Quantitative Research',
-    text: 'Work in small teams on original research: backtests, risk models, and market microstructure studies.',
+    title: 'Quantitative Research Projects',
+    text: 'Work in small teams on original research projects',
     c: '#1f9e89',
     orb: 'searching' as OrbState,
     tint: '#35b779',
@@ -47,12 +47,12 @@ const PILLARS = [
   },
   {
     title: 'Markets',
-    text: 'Financial markets aren’t as distant from daily life as they seem. We use systematic models not to predict outcomes, but to navigate their uncertainty.',
+    text: 'Financial markets aren’t as distant from daily life as they seem. We introduce STEM students to financial markets and provide education',
     c: '#63ce59',
   },
   {
     title: 'Community',
-    text: 'Work hard, play hard. The hours we put into research deserve to be matched by trips, dinners, and nights we actually look forward to.',
+    text: 'The work we put in deserves to be matched by trips, dinners, and events to look forward to.',
     c: '#ffe323',
   },
 ]
@@ -79,7 +79,7 @@ export default function Home() {
       <section ref={hero} className="hero">
         <div className="orb" />
         <div className="container hero__content">
-          <Reveal as="span" className="eyebrow">Applications open</Reveal>
+          <Reveal as="span" className="eyebrow">Applications currently closed</Reveal>
           <Lines as="h1" className="display" lines={['We bridge the gap', 'between STEM and', 'financial markets.']} base={100} />
           <div className="hero__top">
             <Reveal as="p" className="lead" delay={500}>
@@ -104,7 +104,7 @@ export default function Home() {
       />
 
       <Statement
-        text="Financial markets aren’t as distant from daily life as they seem. We use systematic models not to predict outcomes, but to navigate their uncertainty."
+        text="Financial markets aren't as abstract as they might seem."
         highlight={['systematic', 'uncertainty']}
       />
 
@@ -135,7 +135,7 @@ export default function Home() {
         <div className="container">
           <div className="head">
             <Lines lines={['How we think']} className="h2" />
-            <Reveal as="p" className="lead" delay={150}>A glimpse of the models and visuals that shape our research.</Reveal>
+            <Reveal as="p" className="lead" delay={150}>A glimpse of the projects that shape our research.</Reveal>
           </div>
           <div className="tiles">
             <Tile title="Correlation" text="How assets move together across market regimes." delay={0}>

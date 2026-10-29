@@ -79,7 +79,7 @@ export default function About() {
 
       <Stats />
 
-      <ExpandingCta title={['Think like a quant.', 'Start here.']} sub="Applications are open until Oct 28."
+      <ExpandingCta title={['Take action', 'Start here.']} sub="Applications will open again in spring."
         partner
       />
     </div>

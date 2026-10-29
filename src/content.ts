@@ -1,9 +1,9 @@
 export const CLUB = 'TU Quant Club'
 export const TAGLINE = 'Quantitative Trading Club · Munich'
-export const EMAIL = 'hello@tuquantclub.de'
+export const EMAIL = 'tuquantclub@gmail.de'
 // TODO: replace with the real application form link
 export const APPLY_URL = '#/apply'
-export const LINKEDIN_URL = 'https://www.linkedin.com/'
+export const LINKEDIN_URL = 'https://www.linkedin.com/tuquantclub'
 export const INSTAGRAM_URL = 'https://www.instagram.com/tuquantclub'
 
 export const STATS = [

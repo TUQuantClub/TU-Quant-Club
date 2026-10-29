@@ -41,7 +41,7 @@ export function Imprint() {
 
       <h2>Contact</h2>
       <p>
-        Email:  {EMAIL}
+        Email: luis.gonzales@tuquantclub.com {EMAIL}
       </p>
 
       <h2>Register entry</h2>
@@ -96,7 +96,7 @@ export function Privacy() {
       <h2>5. External links</h2>
       <p>
         Links to LinkedIn, Instagram and other sites take you to services operated by third parties. Their own privacy
-        policies apply there.
+        policies apply there. Since our website contains links to external third-party websites over whose content we have no control. The respective operators are responsible for that content. Should we become aware of any legal violations on linked pages, we will remove the corresponding links immediately.
       </p>
 
       <h2>6. Your rights</h2>
@@ -106,6 +106,57 @@ export function Privacy() {
         the right to lodge a complaint with a data protection authority, for example the Bavarian State Office for Data
         Protection Supervision (BayLDA).
       </p>
+
+      <h2>7. Newsletter </h2>
+      <p>
+        If you have subscribed to the newsletter on our club website, we use your email address to send you the newsletter 
+        regularly and to keep you informed about the club. The legal basis for sending the newsletter is your consent (Art. 6(1)(1)(a) GDPR). 
+        You can withdraw your consent at any time to stop receiving the newsletter. 
+        To do so, click "unsubscribe" at the bottom of the newsletter email, 
+        or write to us at tbd@tbd.com or by post. We use Newsletter Tool to send the newsletter.
+        The email address you provided for receiving the newsletter will be deleted as soon as you withdraw 
+        your consent, unless this email address is also used for communication between the club and you other than 
+        sending the newsletter.
+      </p>
+      <h2>8. Data Processing in the Context of Our Club Activities </h2>
+      <h3>Member Management</h3>
+      <p>
+        Member data (...) is processed by the respective officers of our club only for the tasks assigned to them. Specifically, this means:
+        If the board needs member data to carry out its tasks, it may access all member data required for this purpose. This includes in particular tbd.
+        The purpose of processing member data is to pursue the club’s purpose and to administer the club. The legal basis is club membership (Art. 6(1)(b) GDPR).
+        Current member data is stored for the duration of membership and for xyz months thereafter.
+      </p>
+
+      <h3>Photos at Events</h3>
+      <p> Photos of our club activities are published on our website for public relations purposes.
+        The legal basis for publishing the following photos of adults on our website is our club’s legitimate interest as described below, pursuant to Art. 6(1)(f) GDPR:
+      </p>
+      <ul>
+        <li>Team photos, based on our legitimate interest in informing about club activities (here: the team line-up),</li>
+        <li>Photos relating to the game or event, based on our legitimate interest in reporting on (sporting) events,</li>
+        <li>Photos of the audience attending the event, or photos in which people appear only incidentally, based on our legitimate interest in reporting on the event and its success.</li>
+      </ul>
+      <p>
+        You have the right to object to the use of any such photo in which you appear, pursuant to Art. 21(1) GDPR. The club will review whether there are compelling legitimate grounds for the processing that override your interests, rights and freedoms. If not, the photo in question will be deleted.
+      </p>
+
+      <h3>Disclosure of Data to Recipients Outside the Club</h3>
+      <p>Our club discloses member data to the following recipients: tbd</p>
+
+      <h3>Your Rights as a Data Subject</h3>
+      <p>If we process your personal data, you have the following rights:</p>
+      <ul>
+        <li>the right to access the data processed and to receive a copy,</li>
+        <li>the right to rectification if we process inaccurate data about you,</li>
+        <li>the right to erasure, unless exceptions apply that require us to keep the data, such as retention obligations or limitation periods,</li>
+        <li>the right to restriction of processing,</li>
+        <li>the right to withdraw your consent to data processing at any time,</li>
+        <li>the right to object to processing carried out in the public interest or based on legitimate interest,</li>
+        <li>the right to data portability,</li>
+        <li>
+          the right to lodge a complaint with a data protection supervisory authority if you believe we are not processing your data properly. The authority responsible for our club is the Bavarian State Office for Data Protection Supervision (Bayerisches Landesamt für Datenschutzaufsicht, BayLDA). If you live in another German state or outside Germany, you can also contact the data protection authority there.
+        </li>
+      </ul>
     </LegalPage>
   )
 }
@@ -140,10 +191,9 @@ export function Disclaimer() {
         a linked site, we will remove the link.
       </p>
 
-      <h2>Partners</h2>
+      <h2>Copyright</h2>
       <p>
-        Mentioning a partner firm does not mean that the firm endorses the club’s content, or that the club endorses
-        the firm’s products.
+      The content published on this website is subject to German copyright law. Any use beyond the statutory limits of copyright law requires the written consent of the respective rights holders. Where content on this site was not created by the site operator, the copyrights of third parties are respected. Third-party content is marked as such.
       </p>
     </LegalPage>
   )
