@@ -65,11 +65,11 @@ export function viridis(t: number) {
 }
 
 // Partner logos live in public/partners/. Export the white variant of each
-// logo from the Figma "Partner Logos" page (PNG @2x or SVG) under these names.
-// Until a file is there, the banner shows the firm's name as a wordmark.
+// logo from the Figma "Partner Logos" page over the placeholder SVGs (see README there).
+// If a file is missing, the banner shows the firm's name as a wordmark instead.
 export const PARTNERS = [
-  { name: 'Optiver', logo: 'partners/optiver.png', url: 'https://optiver.com' },
-  { name: 'Jane Street', logo: 'partners/jane-street.png', url: 'https://www.janestreet.com' },
-  { name: 'IMC', logo: 'partners/imc.png', url: 'https://www.imc.com' },
-  { name: 'Susquehanna', logo: 'partners/susquehanna.png', url: 'https://sig.com' },
+  { name: 'Optiver', logo: 'partners/optiver.svg', url: 'https://optiver.com' },
+  { name: 'Jane Street', logo: 'partners/jane-street.svg', url: 'https://www.janestreet.com' },
+  { name: 'IMC', logo: 'partners/imc.svg', url: 'https://www.imc.com' },
+  { name: 'Susquehanna', logo: 'partners/susquehanna.svg', url: 'https://sig.com' },
 ]
