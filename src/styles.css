@@ -1662,3 +1662,86 @@ button:focus-visible {
 .about-lab__label {
   margin-bottom: 16px;
 }
+
+/* Partners banner */
+.partners__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.partner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: clamp(120px, 12vw, 180px);
+  padding: 0 clamp(20px, 3vw, 48px);
+  overflow: hidden;
+  transition: background 0.4s ease;
+}
+
+.partner + .partner {
+  border-left: 1px solid var(--line);
+}
+
+.partner::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.partner:hover {
+  background: var(--surface);
+}
+
+.partner:hover::after {
+  transform: scaleX(1);
+}
+
+.partner__img {
+  max-width: 100%;
+  max-height: 44px;
+  width: auto;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  opacity: 0.6;
+  transition: opacity 0.4s ease;
+}
+
+.partner__wordmark {
+  font-size: clamp(18px, 2vw, 26px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #fff;
+  opacity: 0.6;
+  white-space: nowrap;
+  transition: opacity 0.4s ease;
+}
+
+.partner:hover .partner__img,
+.partner:hover .partner__wordmark {
+  opacity: 1;
+}
+
+@media (max-width: 760px) {
+  .partners__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .partner:nth-child(odd) {
+    border-left: 0;
+  }
+
+  .partner:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
+  }
+}

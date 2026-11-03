@@ -6,6 +6,8 @@ import { BellBars, Heatmap, LiveDistribution, PriceLine } from '../components/Ch
 import { ExpandingCta, Stats } from '../components/Blocks'
 import { useInView, useScrollProgress } from '../hooks/scroll'
 import { Orb } from '../components/Orb'
+import { PartnerLogo } from '../components/PartnerLogo'
+import { PARTNERS } from '../content'
 import type { OrbState } from 'thinking-orbs/engine'
 
 const OFFERS = [
@@ -164,6 +166,20 @@ export default function Home() {
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="section" style={{ paddingTop: 0 }}>
+        <div className="container">
+          <div className="head">
+            <Lines lines={['Our partners']} className="h2" />
+            <Reveal as="p" className="lead" delay={150}>The firms that support our workshops, talks and office visits.</Reveal>
+          </div>
+          <Reveal className="partners__grid">
+            {PARTNERS.map((p) => (
+              <PartnerLogo key={p.name} {...p} />
+            ))}
+          </Reveal>
         </div>
       </section>
 

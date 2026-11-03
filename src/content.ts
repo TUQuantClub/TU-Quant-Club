@@ -9,7 +9,7 @@ export const INSTAGRAM_URL = 'https://www.instagram.com/tuquantclub'
 export const STATS = [
   { value: 2019, label: 'Founded', plain: true },
   { value: 40, suffix: '+', label: 'Active members' },
-  { value: 3, label: 'Industry partners' },
+  { value: 4, label: 'Industry partners' },
 ]
 
 export const EVENTS = [
@@ -63,3 +63,13 @@ export function viridis(t: number) {
   const i = Math.round(Math.min(1, Math.max(0, t)) * (VIRIDIS.length - 1))
   return VIRIDIS[i]
 }
+
+// Partner logos live in public/partners/. Export the white variant of each
+// logo from the Figma "Partner Logos" page (PNG @2x or SVG) under these names.
+// Until a file is there, the banner shows the firm's name as a wordmark.
+export const PARTNERS = [
+  { name: 'Optiver', logo: 'partners/optiver.png', url: 'https://optiver.com' },
+  { name: 'Jane Street', logo: 'partners/jane-street.png', url: 'https://www.janestreet.com' },
+  { name: 'IMC', logo: 'partners/imc.png', url: 'https://www.imc.com' },
+  { name: 'Susquehanna', logo: 'partners/susquehanna.png', url: 'https://sig.com' },
+]
