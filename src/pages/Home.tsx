@@ -6,6 +6,8 @@ import { BellBars, Heatmap, LiveDistribution, PriceLine } from '../components/Ch
 import { ExpandingCta, Stats } from '../components/Blocks'
 import { useInView, useScrollProgress } from '../hooks/scroll'
 import { Orb } from '../components/Orb'
+import { PartnerLogo } from '../components/PartnerLogo'
+import { PARTNERS } from '../content'
 import type { OrbState } from 'thinking-orbs/engine'
 
 const OFFERS = [
@@ -88,7 +90,7 @@ export default function Home() {
             </Reveal>
             <Reveal className="hero__ctas" delay={650}>
               <Link to="/apply" className="btn btn--primary">
-                Apply now <span className="arrow">→</span>
+                Apply next semester <span className="arrow">→</span>
               </Link>
               <Link to="/about" className="btn btn--ghost">Learn more</Link>
             </Reveal>
@@ -111,7 +113,7 @@ export default function Home() {
       <HorizontalScroll
         header={
           <div className="head" style={{ marginBottom: 0 }}>
-            <Lines lines={['What we do']} className="h2" />
+            <Lines lines={['Our mission']} className="h2" />
             <Reveal as="p" className="lead" delay={150}>Four ways in. Most members end up doing all of them.</Reveal>
           </div>
         }
@@ -134,14 +136,14 @@ export default function Home() {
       <section className="section">
         <div className="container">
           <div className="head">
-            <Lines lines={['How we think']} className="h2" />
+            <Lines lines={['Our mentality']} className="h2" />
             <Reveal as="p" className="lead" delay={150}>A glimpse of the projects that shape our research.</Reveal>
           </div>
           <div className="tiles">
             <Tile title="Correlation" text="How assets move together across market regimes." delay={0}>
               <Heatmap />
             </Tile>
-            <Tile title="Probability" text="Distributions, not predictions. We model what’s likely." delay={120}>
+            <Tile title="Probability" text="Distributions, not predictions." delay={120}>
               <BellBars />
             </Tile>
             <Tile title="Price action" text="Every price move carries information." delay={240}>
@@ -167,11 +169,25 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section" style={{ paddingTop: 0 }}>
+        <div className="container">
+          <div className="head">
+            <Lines lines={['Our partners']} className="h2" />
+            <Reveal as="p" className="lead" delay={150}>The firms that support our workshops, talks and office visits.</Reveal>
+          </div>
+          <Reveal className="partners__grid">
+            {PARTNERS.map((p) => (
+              <PartnerLogo key={p.name} {...p} />
+            ))}
+          </Reveal>
+        </div>
+      </section>
+
       <Stats />
 
       <ExpandingCta
-        title={['Applications', 'are open.']}
-        sub="Oct 1 – 28 · No finance background required."
+        title={['Applications', 'will open again in spring.']}
+        sub="Apply next Semester · No finance background required."
       />
     </div>
   )

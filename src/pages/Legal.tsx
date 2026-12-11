@@ -118,6 +118,8 @@ export function Privacy() {
         your consent, unless this email address is also used for communication between the club and you other than 
         sending the newsletter.
       </p>
+
+
       <h2>8. Data Processing in the Context of Our Club Activities </h2>
       <h3>Member Management</h3>
       <p>
@@ -126,6 +128,7 @@ export function Privacy() {
         The purpose of processing member data is to pursue the club’s purpose and to administer the club. The legal basis is club membership (Art. 6(1)(b) GDPR).
         Current member data is stored for the duration of membership and for xyz months thereafter.
       </p>
+
 
       <h3>Photos at Events</h3>
       <p> Photos of our club activities are published on our website for public relations purposes.
@@ -136,6 +139,7 @@ export function Privacy() {
         <li>Photos relating to the game or event, based on our legitimate interest in reporting on (sporting) events,</li>
         <li>Photos of the audience attending the event, or photos in which people appear only incidentally, based on our legitimate interest in reporting on the event and its success.</li>
       </ul>
+
       <p>
         You have the right to object to the use of any such photo in which you appear, pursuant to Art. 21(1) GDPR. The club will review whether there are compelling legitimate grounds for the processing that override your interests, rights and freedoms. If not, the photo in question will be deleted.
       </p>
@@ -145,19 +149,19 @@ export function Privacy() {
 
       <h3>Your Rights as a Data Subject</h3>
       <p>If we process your personal data, you have the following rights:</p>
-      <ul>
-        <li>the right to access the data processed and to receive a copy,</li>
-        <li>the right to rectification if we process inaccurate data about you,</li>
-        <li>the right to erasure, unless exceptions apply that require us to keep the data, such as retention obligations or limitation periods,</li>
-        <li>the right to restriction of processing,</li>
-        <li>the right to withdraw your consent to data processing at any time,</li>
-        <li>the right to object to processing carried out in the public interest or based on legitimate interest,</li>
-        <li>the right to data portability,</li>
-        <li>
-          the right to lodge a complaint with a data protection supervisory authority if you believe we are not processing your data properly. The authority responsible for our club is the Bavarian State Office for Data Protection Supervision (Bayerisches Landesamt für Datenschutzaufsicht, BayLDA). If you live in another German state or outside Germany, you can also contact the data protection authority there.
-        </li>
-      </ul>
-    </LegalPage>
+        <ul>
+          <li>the right to access the data processed and to receive a copy,</li>
+          <li>the right to rectification if we process inaccurate data about you,</li>
+          <li>the right to erasure, unless exceptions apply that require us to keep the data, such as retention obligations or limitation periods,</li>
+          <li>the right to restriction of processing,</li>
+          <li>the right to withdraw your consent to data processing at any time,</li>
+          <li>the right to object to processing carried out in the public interest or based on legitimate interest,</li>
+          <li>the right to data portability,</li>
+          <li>
+            the right to lodge a complaint with a data protection supervisory authority if you believe we are not processing your data properly. The authority responsible for our club is the Bavarian State Office for Data Protection Supervision (Bayerisches Landesamt für Datenschutzaufsicht, BayLDA). If you live in another German state or outside Germany, you can also contact the data protection authority there.
+          </li>
+        </ul>
+      </LegalPage>
   )
 }
 
