@@ -1,9 +1,9 @@
 name: Deploy to GitHub Pages
 
-# Manual only for now. To deploy on every push, add:
-#   push:
-#     branches: [main]
+# Deploys when a GitHub release is published, or manually.
 on:
+  release:
+    types: [published]
   workflow_dispatch:
 
 permissions:
@@ -27,6 +27,7 @@ jobs:
       - run: npm ci
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
+        if: ${{ !env.ACT }}
         with:
           path: dist
   deploy:
@@ -37,4 +38,5 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
+        if: ${{ !env.ACT }}
         uses: actions/deploy-pages@v4
